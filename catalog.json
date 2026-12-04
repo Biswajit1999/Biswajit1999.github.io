@@ -1,5 +1,60 @@
 [
   {
+    "name": "Biswajit1999",
+    "description": "GitHub profile hub for Biswajit Jana, connecting astrophysics, astronomical instrumentation, exoplanet research, scientific computing, reproducible data analysis and the strongest public research repositories in the portfolio.",
+    "category": "Exoplanets & spectroscopy",
+    "language": "Python",
+    "topics": [
+      "astronomical-instrumentation",
+      "astronomy",
+      "astrophysics",
+      "biswajit-jana",
+      "exoplanet-research",
+      "exoplanets",
+      "github-profile",
+      "open-science",
+      "python",
+      "reproducible-research",
+      "research-portfolio",
+      "research-software",
+      "scientific-computing"
+    ],
+    "repository_url": "https://github.com/Biswajit1999/Biswajit1999",
+    "live_url": null,
+    "updated_at": "2026-10-15T00:07:30Z",
+    "pushed_at": "2026-12-04T01:11:13Z"
+  },
+  {
+    "name": "JWST-Cosmic-Anomaly-Lab",
+    "description": "Provenance-first multi-survey JWST spectroscopy, source evidence, physical baselines and calibrated anomaly-search research.",
+    "category": "Exoplanets & spectroscopy",
+    "language": "Python",
+    "topics": [],
+    "repository_url": "https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab",
+    "live_url": null,
+    "updated_at": "2026-11-12T08:37:05Z",
+    "pushed_at": "2026-12-03T10:08:49Z"
+  },
+  {
+    "name": "Biswajit1999.github.io",
+    "description": "Automatically refreshed discovery index for Biswajit Jana astronomy research software, live scientific projects, source repositories and project sitemaps.",
+    "category": "Other research & software",
+    "language": "HTML",
+    "topics": [
+      "astronomy",
+      "astrophysics",
+      "github-pages",
+      "open-science",
+      "portfolio",
+      "research-software",
+      "scientific-computing"
+    ],
+    "repository_url": "https://github.com/Biswajit1999/Biswajit1999.github.io",
+    "live_url": "https://biswajit1999.github.io/",
+    "updated_at": "2026-11-12T13:40:28Z",
+    "pushed_at": "2026-12-03T03:46:34Z"
+  },
+  {
     "name": "daily-astro-notebooks",
     "description": "Collection of reproducible astronomy notebooks covering astrophysics, observational data, simulations and scientific-computing exercises. Includes documented computational analysis, visualization and reproducible workflows appropriate to the project scope.",
     "category": "Scientific computing",
@@ -36,17 +91,6 @@
     "live_url": "https://biswajit1999.github.io/open-exoplanet-discovery-lab/",
     "updated_at": "2026-10-24T03:06:28Z",
     "pushed_at": "2026-12-02T23:07:46Z"
-  },
-  {
-    "name": "JWST-Cosmic-Anomaly-Lab",
-    "description": "Provenance-first multi-survey JWST spectroscopy, source evidence, physical baselines and calibrated anomaly-search research.",
-    "category": "Exoplanets & spectroscopy",
-    "language": "Python",
-    "topics": [],
-    "repository_url": "https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab",
-    "live_url": null,
-    "updated_at": "2026-11-12T08:37:05Z",
-    "pushed_at": "2026-12-02T22:58:14Z"
   },
   {
     "name": "rv-activity-disentangler",
@@ -104,31 +148,6 @@
     "live_url": "https://biswajit1999.github.io/asteroseismology-mode-lab/",
     "updated_at": "2026-11-19T14:38:24Z",
     "pushed_at": "2026-12-02T22:04:22Z"
-  },
-  {
-    "name": "Biswajit1999",
-    "description": "GitHub profile hub for Biswajit Jana, connecting astrophysics, astronomical instrumentation, exoplanet research, scientific computing, reproducible data analysis and the strongest public research repositories in the portfolio.",
-    "category": "Exoplanets & spectroscopy",
-    "language": "Python",
-    "topics": [
-      "astronomical-instrumentation",
-      "astronomy",
-      "astrophysics",
-      "biswajit-jana",
-      "exoplanet-research",
-      "exoplanets",
-      "github-profile",
-      "open-science",
-      "python",
-      "reproducible-research",
-      "research-portfolio",
-      "research-software",
-      "scientific-computing"
-    ],
-    "repository_url": "https://github.com/Biswajit1999/Biswajit1999",
-    "live_url": null,
-    "updated_at": "2026-10-15T00:07:30Z",
-    "pushed_at": "2026-12-02T21:40:54Z"
   },
   {
     "name": "exolight-transit-lab",
@@ -350,25 +369,6 @@
     "live_url": "https://biswajit1999.github.io/exoearth-cadence-benchmark/",
     "updated_at": "2026-11-19T17:33:15Z",
     "pushed_at": "2026-12-01T23:50:24Z"
-  },
-  {
-    "name": "Biswajit1999.github.io",
-    "description": "Automatically refreshed discovery index for Biswajit Jana astronomy research software, live scientific projects, source repositories and project sitemaps.",
-    "category": "Other research & software",
-    "language": "HTML",
-    "topics": [
-      "astronomy",
-      "astrophysics",
-      "github-pages",
-      "open-science",
-      "portfolio",
-      "research-software",
-      "scientific-computing"
-    ],
-    "repository_url": "https://github.com/Biswajit1999/Biswajit1999.github.io",
-    "live_url": "https://biswajit1999.github.io/",
-    "updated_at": "2026-11-12T13:40:28Z",
-    "pushed_at": "2026-12-01T22:34:56Z"
   },
   {
     "name": "cosmic-unknowns",
