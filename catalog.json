@@ -1,5 +1,64 @@
 [
   {
+    "name": "rv-activity-disentangler",
+    "description": "Reproducible audit of 2,000 public NEID solar RV exposures: nightly variability, irregular-cadence structure and quality-cut sensitivity.",
+    "category": "Exoplanets & spectroscopy",
+    "language": "Python",
+    "topics": [
+      "astronomical-spectroscopy",
+      "astronomy",
+      "astrophysics",
+      "data-analysis",
+      "doppler-spectroscopy",
+      "exoplanet-research",
+      "exoplanets",
+      "neid",
+      "precision-radial-velocity",
+      "precision-spectroscopy",
+      "quality-control",
+      "radial-velocity",
+      "reproducible-research",
+      "research-software",
+      "scientific-computing",
+      "solar-spectroscopy",
+      "spectroscopy",
+      "stellar-activity",
+      "stellar-astrophysics",
+      "time-series-analysis"
+    ],
+    "repository_url": "https://github.com/Biswajit1999/rv-activity-disentangler",
+    "live_url": "https://biswajit1999.github.io/rv-activity-disentangler/",
+    "updated_at": "2026-12-08T05:52:13Z",
+    "pushed_at": "2026-12-08T14:27:49Z"
+  },
+  {
+    "name": "gaia-star-pairs",
+    "description": "Gaia stellar-pair analysis for common proper motion, parallax consistency and binary-candidate diagnostics, using reproducible catalogue analysis to distinguish physically associated systems from chance alignments.",
+    "category": "Scientific computing",
+    "language": "Python",
+    "topics": [
+      "astrometry",
+      "astronomy",
+      "astrophysics",
+      "binary-stars",
+      "catalog-analysis",
+      "common-proper-motion",
+      "data-analysis",
+      "gaia",
+      "gaia-dr3",
+      "parallax",
+      "proper-motion",
+      "reproducible-research",
+      "research-software",
+      "scientific-computing",
+      "stellar-astrophysics"
+    ],
+    "repository_url": "https://github.com/Biswajit1999/gaia-star-pairs",
+    "live_url": "https://biswajit1999.github.io/gaia-star-pairs/",
+    "updated_at": "2026-10-15T00:07:54Z",
+    "pushed_at": "2026-12-08T12:39:34Z"
+  },
+  {
     "name": "Biswajit1999",
     "description": "GitHub profile hub for Biswajit Jana, connecting astrophysics, astronomical instrumentation, exoplanet research, scientific computing, reproducible data analysis and the strongest public research repositories in the portfolio.",
     "category": "Exoplanets & spectroscopy",
@@ -22,7 +81,53 @@
     "repository_url": "https://github.com/Biswajit1999/Biswajit1999",
     "live_url": null,
     "updated_at": "2026-10-15T00:07:30Z",
-    "pushed_at": "2026-12-07T08:29:02Z"
+    "pushed_at": "2026-12-08T10:59:35Z"
+  },
+  {
+    "name": "tess-stray-light",
+    "description": "TESS stray-light systematics study using source-linked mission data and reproducible diagnostics to examine background contamination, photometric quality and the observational limits imposed by scattered light.",
+    "category": "Exoplanets & spectroscopy",
+    "language": "Python",
+    "topics": [
+      "astronomy",
+      "astrophysics",
+      "background-subtraction",
+      "data-analysis",
+      "data-quality",
+      "instrument-systematics",
+      "observational-astronomy",
+      "photometry",
+      "reproducible-research",
+      "research-software",
+      "scientific-computing",
+      "stray-light",
+      "tess",
+      "time-series-analysis",
+      "transit-photometry"
+    ],
+    "repository_url": "https://github.com/Biswajit1999/tess-stray-light",
+    "live_url": "https://biswajit1999.github.io/tess-stray-light/",
+    "updated_at": "2026-10-15T00:07:38Z",
+    "pushed_at": "2026-12-08T10:51:25Z"
+  },
+  {
+    "name": "Biswajit1999.github.io",
+    "description": "Automatically refreshed discovery index for Biswajit Jana astronomy research software, live scientific projects, source repositories and project sitemaps.",
+    "category": "Other research & software",
+    "language": "HTML",
+    "topics": [
+      "astronomy",
+      "astrophysics",
+      "github-pages",
+      "open-science",
+      "portfolio",
+      "research-software",
+      "scientific-computing"
+    ],
+    "repository_url": "https://github.com/Biswajit1999/Biswajit1999.github.io",
+    "live_url": "https://biswajit1999.github.io/",
+    "updated_at": "2026-11-12T13:40:28Z",
+    "pushed_at": "2026-12-07T15:13:47Z"
   },
   {
     "name": "finding-earth-2",
@@ -55,25 +160,6 @@
     "pushed_at": "2026-12-06T14:02:28Z"
   },
   {
-    "name": "Biswajit1999.github.io",
-    "description": "Automatically refreshed discovery index for Biswajit Jana astronomy research software, live scientific projects, source repositories and project sitemaps.",
-    "category": "Other research & software",
-    "language": "HTML",
-    "topics": [
-      "astronomy",
-      "astrophysics",
-      "github-pages",
-      "open-science",
-      "portfolio",
-      "research-software",
-      "scientific-computing"
-    ],
-    "repository_url": "https://github.com/Biswajit1999/Biswajit1999.github.io",
-    "live_url": "https://biswajit1999.github.io/",
-    "updated_at": "2026-11-12T13:40:28Z",
-    "pushed_at": "2026-12-06T13:26:00Z"
-  },
-  {
     "name": "cross-archive-provenance",
     "description": "Cross-archive astronomy provenance framework for source identity, metadata reconciliation, catalogue crossmatching, reproducible joins and traceable scientific datasets across heterogeneous public astronomical archives.",
     "category": "Scientific computing",
@@ -98,33 +184,6 @@
     "live_url": null,
     "updated_at": "2026-10-15T00:07:21Z",
     "pushed_at": "2026-12-04T23:40:00Z"
-  },
-  {
-    "name": "tess-stray-light",
-    "description": "TESS stray-light systematics study using source-linked mission data and reproducible diagnostics to examine background contamination, photometric quality and the observational limits imposed by scattered light.",
-    "category": "Exoplanets & spectroscopy",
-    "language": "Python",
-    "topics": [
-      "astronomy",
-      "astrophysics",
-      "background-subtraction",
-      "data-analysis",
-      "data-quality",
-      "instrument-systematics",
-      "observational-astronomy",
-      "photometry",
-      "reproducible-research",
-      "research-software",
-      "scientific-computing",
-      "stray-light",
-      "tess",
-      "time-series-analysis",
-      "transit-photometry"
-    ],
-    "repository_url": "https://github.com/Biswajit1999/tess-stray-light",
-    "live_url": "https://biswajit1999.github.io/tess-stray-light/",
-    "updated_at": "2026-10-15T00:07:38Z",
-    "pushed_at": "2026-12-04T23:37:54Z"
   },
   {
     "name": "dark-matter-lensing-auditor",
@@ -242,33 +301,6 @@
     "pushed_at": "2026-12-04T23:33:51Z"
   },
   {
-    "name": "gaia-star-pairs",
-    "description": "Gaia stellar-pair analysis for common proper motion, parallax consistency and binary-candidate diagnostics, using reproducible catalogue analysis to distinguish physically associated systems from chance alignments.",
-    "category": "Scientific computing",
-    "language": "Python",
-    "topics": [
-      "astrometry",
-      "astronomy",
-      "astrophysics",
-      "binary-stars",
-      "catalog-analysis",
-      "common-proper-motion",
-      "data-analysis",
-      "gaia",
-      "gaia-dr3",
-      "parallax",
-      "proper-motion",
-      "reproducible-research",
-      "research-software",
-      "scientific-computing",
-      "stellar-astrophysics"
-    ],
-    "repository_url": "https://github.com/Biswajit1999/gaia-star-pairs",
-    "live_url": "https://biswajit1999.github.io/gaia-star-pairs/",
-    "updated_at": "2026-10-15T00:07:54Z",
-    "pushed_at": "2026-12-04T23:32:12Z"
-  },
-  {
     "name": "open-exoplanet-discovery-lab",
     "description": "Open exoplanet-discovery laboratory for transit and radial-velocity signals, candidate testing, public data and reproducible detection workflows. Uses reproducible numerical experiments, parameter exploration and quantitative scientific visualization.",
     "category": "Exoplanets & spectroscopy",
@@ -305,38 +337,6 @@
     "live_url": null,
     "updated_at": "2026-11-12T08:37:05Z",
     "pushed_at": "2026-12-04T10:45:39Z"
-  },
-  {
-    "name": "rv-activity-disentangler",
-    "description": "Reproducible audit of 2,000 public NEID solar RV exposures: nightly variability, irregular-cadence structure and quality-cut sensitivity.",
-    "category": "Exoplanets & spectroscopy",
-    "language": "TypeScript",
-    "topics": [
-      "astronomical-spectroscopy",
-      "astronomy",
-      "astrophysics",
-      "data-analysis",
-      "doppler-spectroscopy",
-      "exoplanet-research",
-      "exoplanets",
-      "neid",
-      "precision-radial-velocity",
-      "precision-spectroscopy",
-      "quality-control",
-      "radial-velocity",
-      "reproducible-research",
-      "research-software",
-      "scientific-computing",
-      "solar-spectroscopy",
-      "spectroscopy",
-      "stellar-activity",
-      "stellar-astrophysics",
-      "time-series-analysis"
-    ],
-    "repository_url": "https://github.com/Biswajit1999/rv-activity-disentangler",
-    "live_url": "https://biswajit1999.github.io/rv-activity-disentangler/",
-    "updated_at": "2026-10-17T00:46:56Z",
-    "pushed_at": "2026-12-04T10:31:56Z"
   },
   {
     "name": "daily-astro-notebooks",
