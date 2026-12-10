@@ -1,5 +1,16 @@
 [
   {
+    "name": "JWST-Cosmic-Anomaly-Lab",
+    "description": "Provenance-first multi-survey JWST spectroscopy, source evidence, physical baselines and calibrated anomaly-search research.",
+    "category": "Exoplanets & spectroscopy",
+    "language": "Python",
+    "topics": [],
+    "repository_url": "https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab",
+    "live_url": null,
+    "updated_at": "2026-11-12T08:37:05Z",
+    "pushed_at": "2026-12-10T19:29:00Z"
+  },
+  {
     "name": "Biswajit1999",
     "description": "GitHub profile hub for Biswajit Jana, connecting astrophysics, astronomical instrumentation, exoplanet research, scientific computing, reproducible data analysis and the strongest public research repositories in the portfolio.",
     "category": "Exoplanets & spectroscopy",
@@ -22,67 +33,7 @@
     "repository_url": "https://github.com/Biswajit1999/Biswajit1999",
     "live_url": null,
     "updated_at": "2026-10-15T00:07:30Z",
-    "pushed_at": "2026-12-09T11:38:22Z"
-  },
-  {
-    "name": "JWST-Cosmic-Anomaly-Lab",
-    "description": "Provenance-first multi-survey JWST spectroscopy, source evidence, physical baselines and calibrated anomaly-search research.",
-    "category": "Exoplanets & spectroscopy",
-    "language": "Python",
-    "topics": [],
-    "repository_url": "https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab",
-    "live_url": null,
-    "updated_at": "2026-11-12T08:37:05Z",
-    "pushed_at": "2026-12-09T03:00:29Z"
-  },
-  {
-    "name": "finding-earth-2",
-    "description": "Archive-driven, reproducible search for Earth-like exoplanets using public catalogues, habitable-zone filters, planetary parameters, Bayesian reasoning, provenance checks and interactive visual analysis to narrow thousands of records into high-interest candidates.",
-    "category": "Exoplanets & spectroscopy",
-    "language": "Python",
-    "topics": [
-      "astrobiology",
-      "astronomy",
-      "astrophysics",
-      "bayesian-inference",
-      "data-analysis",
-      "data-visualization",
-      "earth-like-planets",
-      "exoplanet-catalog",
-      "exoplanet-research",
-      "exoplanets",
-      "habitability",
-      "habitable-zone",
-      "nasa-exoplanet-archive",
-      "nextjs",
-      "python",
-      "reproducible-research",
-      "research-software",
-      "scientific-computing"
-    ],
-    "repository_url": "https://github.com/Biswajit1999/finding-earth-2",
-    "live_url": "https://biswajit1999.github.io/finding-earth-2/",
-    "updated_at": "2026-11-06T08:31:46Z",
-    "pushed_at": "2026-12-08T16:02:35Z"
-  },
-  {
-    "name": "Biswajit1999.github.io",
-    "description": "Automatically refreshed discovery index for Biswajit Jana astronomy research software, live scientific projects, source repositories and project sitemaps.",
-    "category": "Other research & software",
-    "language": "HTML",
-    "topics": [
-      "astronomy",
-      "astrophysics",
-      "github-pages",
-      "open-science",
-      "portfolio",
-      "research-software",
-      "scientific-computing"
-    ],
-    "repository_url": "https://github.com/Biswajit1999/Biswajit1999.github.io",
-    "live_url": "https://biswajit1999.github.io/",
-    "updated_at": "2026-11-12T13:40:28Z",
-    "pushed_at": "2026-12-08T15:27:57Z"
+    "pushed_at": "2026-12-10T14:33:16Z"
   },
   {
     "name": "rv-activity-disentangler",
@@ -114,7 +65,56 @@
     "repository_url": "https://github.com/Biswajit1999/rv-activity-disentangler",
     "live_url": "https://biswajit1999.github.io/rv-activity-disentangler/",
     "updated_at": "2026-12-08T05:52:13Z",
-    "pushed_at": "2026-12-08T14:27:49Z"
+    "pushed_at": "2026-12-10T05:10:30Z"
+  },
+  {
+    "name": "Biswajit1999.github.io",
+    "description": "Automatically refreshed discovery index for Biswajit Jana astronomy research software, live scientific projects, source repositories and project sitemaps.",
+    "category": "Other research & software",
+    "language": "HTML",
+    "topics": [
+      "astronomy",
+      "astrophysics",
+      "github-pages",
+      "open-science",
+      "portfolio",
+      "research-software",
+      "scientific-computing"
+    ],
+    "repository_url": "https://github.com/Biswajit1999/Biswajit1999.github.io",
+    "live_url": "https://biswajit1999.github.io/",
+    "updated_at": "2026-11-12T13:40:28Z",
+    "pushed_at": "2026-12-09T17:53:49Z"
+  },
+  {
+    "name": "finding-earth-2",
+    "description": "Archive-driven, reproducible search for Earth-like exoplanets using public catalogues, habitable-zone filters, planetary parameters, Bayesian reasoning, provenance checks and interactive visual analysis to narrow thousands of records into high-interest candidates.",
+    "category": "Exoplanets & spectroscopy",
+    "language": "Python",
+    "topics": [
+      "astrobiology",
+      "astronomy",
+      "astrophysics",
+      "bayesian-inference",
+      "data-analysis",
+      "data-visualization",
+      "earth-like-planets",
+      "exoplanet-catalog",
+      "exoplanet-research",
+      "exoplanets",
+      "habitability",
+      "habitable-zone",
+      "nasa-exoplanet-archive",
+      "nextjs",
+      "python",
+      "reproducible-research",
+      "research-software",
+      "scientific-computing"
+    ],
+    "repository_url": "https://github.com/Biswajit1999/finding-earth-2",
+    "live_url": "https://biswajit1999.github.io/finding-earth-2/",
+    "updated_at": "2026-11-06T08:31:46Z",
+    "pushed_at": "2026-12-08T16:02:35Z"
   },
   {
     "name": "gaia-star-pairs",
