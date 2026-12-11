@@ -1,14 +1,45 @@
 [
   {
     "name": "JWST-Cosmic-Anomaly-Lab",
-    "description": "Provenance-first multi-survey JWST spectroscopy, source evidence, physical baselines and calibrated anomaly-search research.",
-    "category": "Exoplanets & spectroscopy",
+    "description": "JWST archive research by Biswajit Jana, including the JADES 103607 infrared transient candidate in GOODS-S, early galaxy evolution, and reproducible multi-survey analysis.",
+    "category": "Cosmology & galaxies",
     "language": "Python",
-    "topics": [],
+    "topics": [
+      "astronomical-transients",
+      "goods-s",
+      "jades",
+      "jades-103607",
+      "jwst",
+      "nircam",
+      "reproducible-research",
+      "time-domain-astronomy"
+    ],
     "repository_url": "https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab",
     "live_url": null,
-    "updated_at": "2026-11-12T08:37:05Z",
-    "pushed_at": "2026-12-10T19:29:00Z"
+    "updated_at": "2026-12-11T06:44:28Z",
+    "pushed_at": "2026-12-11T19:39:32Z"
+  },
+  {
+    "name": "PhotonSense-Lab",
+    "description": "Optical engineering, remote sensing, LiDAR and Raspberry Pi scientific instrumentation: radiometry, calibration, point-cloud validation and PSF-aware image fusion.",
+    "category": "Time-domain & radio astronomy",
+    "language": "Python",
+    "topics": [],
+    "repository_url": "https://github.com/Biswajit1999/PhotonSense-Lab",
+    "live_url": "https://biswajit1999.github.io/PhotonSense-Lab/",
+    "updated_at": "2026-12-11T15:05:26Z",
+    "pushed_at": "2026-12-11T19:15:44Z"
+  },
+  {
+    "name": "FaintTrack-Survey",
+    "description": "Reproducible astronomical moving-source detection using ZTF difference images, WCS registration, motion stacking, injection recovery, PSF photometry and candidate validation.",
+    "category": "Other research & software",
+    "language": "Python",
+    "topics": [],
+    "repository_url": "https://github.com/Biswajit1999/FaintTrack-Survey",
+    "live_url": "https://biswajit1999.github.io/FaintTrack-Survey/",
+    "updated_at": "2026-12-11T14:34:03Z",
+    "pushed_at": "2026-12-11T19:15:29Z"
   },
   {
     "name": "Biswajit1999",
@@ -33,7 +64,26 @@
     "repository_url": "https://github.com/Biswajit1999/Biswajit1999",
     "live_url": null,
     "updated_at": "2026-10-15T00:07:30Z",
-    "pushed_at": "2026-12-10T14:33:16Z"
+    "pushed_at": "2026-12-11T15:19:55Z"
+  },
+  {
+    "name": "Biswajit1999.github.io",
+    "description": "Automatically refreshed discovery index for Biswajit Jana astronomy research software, live scientific projects, source repositories and project sitemaps.",
+    "category": "Other research & software",
+    "language": "HTML",
+    "topics": [
+      "astronomy",
+      "astrophysics",
+      "github-pages",
+      "open-science",
+      "portfolio",
+      "research-software",
+      "scientific-computing"
+    ],
+    "repository_url": "https://github.com/Biswajit1999/Biswajit1999.github.io",
+    "live_url": "https://biswajit1999.github.io/",
+    "updated_at": "2026-11-12T13:40:28Z",
+    "pushed_at": "2026-12-10T19:38:25Z"
   },
   {
     "name": "rv-activity-disentangler",
@@ -66,25 +116,6 @@
     "live_url": "https://biswajit1999.github.io/rv-activity-disentangler/",
     "updated_at": "2026-12-08T05:52:13Z",
     "pushed_at": "2026-12-10T05:10:30Z"
-  },
-  {
-    "name": "Biswajit1999.github.io",
-    "description": "Automatically refreshed discovery index for Biswajit Jana astronomy research software, live scientific projects, source repositories and project sitemaps.",
-    "category": "Other research & software",
-    "language": "HTML",
-    "topics": [
-      "astronomy",
-      "astrophysics",
-      "github-pages",
-      "open-science",
-      "portfolio",
-      "research-software",
-      "scientific-computing"
-    ],
-    "repository_url": "https://github.com/Biswajit1999/Biswajit1999.github.io",
-    "live_url": "https://biswajit1999.github.io/",
-    "updated_at": "2026-11-12T13:40:28Z",
-    "pushed_at": "2026-12-09T17:53:49Z"
   },
   {
     "name": "finding-earth-2",
