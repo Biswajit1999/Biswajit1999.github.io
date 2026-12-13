@@ -1,41 +1,5 @@
 [
   {
-    "name": "PhotonSense-Lab",
-    "description": "Optical engineering, remote sensing, LiDAR and Raspberry Pi scientific instrumentation: radiometry, calibration, point-cloud validation and PSF-aware image fusion.",
-    "category": "Time-domain & radio astronomy",
-    "language": "Python",
-    "topics": [],
-    "repository_url": "https://github.com/Biswajit1999/PhotonSense-Lab",
-    "live_url": "https://biswajit1999.github.io/PhotonSense-Lab/",
-    "updated_at": "2026-12-11T15:05:26Z",
-    "pushed_at": "2026-12-12T15:33:00Z"
-  },
-  {
-    "name": "Biswajit1999",
-    "description": "GitHub profile hub for Biswajit Jana, connecting astrophysics, astronomical instrumentation, exoplanet research, scientific computing, reproducible data analysis and the strongest public research repositories in the portfolio.",
-    "category": "Exoplanets & spectroscopy",
-    "language": "Python",
-    "topics": [
-      "astronomical-instrumentation",
-      "astronomy",
-      "astrophysics",
-      "biswajit-jana",
-      "exoplanet-research",
-      "exoplanets",
-      "github-profile",
-      "open-science",
-      "python",
-      "reproducible-research",
-      "research-portfolio",
-      "research-software",
-      "scientific-computing"
-    ],
-    "repository_url": "https://github.com/Biswajit1999/Biswajit1999",
-    "live_url": null,
-    "updated_at": "2026-10-15T00:07:30Z",
-    "pushed_at": "2026-12-12T14:53:51Z"
-  },
-  {
     "name": "JWST-Cosmic-Anomaly-Lab",
     "description": "Biswajit Jana's JWST archive research on the October-November 2026 infrared transient candidate near JADES 103607 in GOODS-S, GLIMPSE-17775, early galaxy evolution, and exoplanet transits.",
     "category": "Exoplanets & spectroscopy",
@@ -65,7 +29,32 @@
     "repository_url": "https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab",
     "live_url": null,
     "updated_at": "2026-12-12T14:14:23Z",
-    "pushed_at": "2026-12-12T14:15:28Z"
+    "pushed_at": "2026-12-13T17:59:19Z"
+  },
+  {
+    "name": "Biswajit1999",
+    "description": "GitHub profile hub for Biswajit Jana, connecting astrophysics, astronomical instrumentation, exoplanet research, scientific computing, reproducible data analysis and the strongest public research repositories in the portfolio.",
+    "category": "Exoplanets & spectroscopy",
+    "language": "Python",
+    "topics": [
+      "astronomical-instrumentation",
+      "astronomy",
+      "astrophysics",
+      "biswajit-jana",
+      "exoplanet-research",
+      "exoplanets",
+      "github-profile",
+      "open-science",
+      "python",
+      "reproducible-research",
+      "research-portfolio",
+      "research-software",
+      "scientific-computing"
+    ],
+    "repository_url": "https://github.com/Biswajit1999/Biswajit1999",
+    "live_url": null,
+    "updated_at": "2026-10-15T00:07:30Z",
+    "pushed_at": "2026-12-13T13:34:03Z"
   },
   {
     "name": "Biswajit1999.github.io",
@@ -84,7 +73,18 @@
     "repository_url": "https://github.com/Biswajit1999/Biswajit1999.github.io",
     "live_url": "https://biswajit1999.github.io/",
     "updated_at": "2026-11-12T13:40:28Z",
-    "pushed_at": "2026-12-11T20:48:19Z"
+    "pushed_at": "2026-12-12T19:36:24Z"
+  },
+  {
+    "name": "PhotonSense-Lab",
+    "description": "Optical engineering, remote sensing, LiDAR and Raspberry Pi scientific instrumentation: radiometry, calibration, point-cloud validation and PSF-aware image fusion.",
+    "category": "Time-domain & radio astronomy",
+    "language": "Python",
+    "topics": [],
+    "repository_url": "https://github.com/Biswajit1999/PhotonSense-Lab",
+    "live_url": "https://biswajit1999.github.io/PhotonSense-Lab/",
+    "updated_at": "2026-12-11T15:05:26Z",
+    "pushed_at": "2026-12-12T15:33:00Z"
   },
   {
     "name": "FaintTrack-Survey",
