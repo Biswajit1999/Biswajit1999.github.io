@@ -1,7 +1,7 @@
 [
   {
     "name": "JWST-Cosmic-Anomaly-Lab",
-    "description": "Biswajit Jana's JWST archive research on the October-November 2026 infrared transient candidate near JADES 103607 in GOODS-S, GLIMPSE-17775, early galaxy evolution, and exoplanet transits.",
+    "description": "Biswajit Jana's JWST research on the October-November 2026 JADES 103607 infrared transient candidate in GOODS-S, with Hubble, Spitzer and Chandra comparisons, plus GLIMPSE-17775 and exoplanet transits.",
     "category": "Exoplanets & spectroscopy",
     "language": "Python",
     "topics": [
@@ -28,8 +28,8 @@
     ],
     "repository_url": "https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab",
     "live_url": null,
-    "updated_at": "2026-12-12T14:14:23Z",
-    "pushed_at": "2026-12-13T17:59:19Z"
+    "updated_at": "2026-12-14T19:18:22Z",
+    "pushed_at": "2026-12-14T19:18:21Z"
   },
   {
     "name": "Biswajit1999",
@@ -54,7 +54,7 @@
     "repository_url": "https://github.com/Biswajit1999/Biswajit1999",
     "live_url": null,
     "updated_at": "2026-10-15T00:07:30Z",
-    "pushed_at": "2026-12-13T13:34:03Z"
+    "pushed_at": "2026-12-14T14:25:26Z"
   },
   {
     "name": "Biswajit1999.github.io",
@@ -73,7 +73,7 @@
     "repository_url": "https://github.com/Biswajit1999/Biswajit1999.github.io",
     "live_url": "https://biswajit1999.github.io/",
     "updated_at": "2026-11-12T13:40:28Z",
-    "pushed_at": "2026-12-12T19:36:24Z"
+    "pushed_at": "2026-12-13T19:01:55Z"
   },
   {
     "name": "PhotonSense-Lab",
