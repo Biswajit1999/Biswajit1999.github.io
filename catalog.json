@@ -1,5 +1,68 @@
 [
   {
+    "name": "Biswajit1999",
+    "description": "GitHub profile hub for Biswajit Jana, connecting astrophysics, astronomical instrumentation, exoplanet research, scientific computing, reproducible data analysis and the strongest public research repositories in the portfolio.",
+    "category": "Exoplanets & spectroscopy",
+    "language": "Python",
+    "topics": [
+      "astronomical-instrumentation",
+      "astronomy",
+      "astrophysics",
+      "biswajit-jana",
+      "exoplanet-research",
+      "exoplanets",
+      "github-profile",
+      "open-science",
+      "python",
+      "reproducible-research",
+      "research-portfolio",
+      "research-software",
+      "scientific-computing"
+    ],
+    "repository_url": "https://github.com/Biswajit1999/Biswajit1999",
+    "live_url": null,
+    "updated_at": "2026-10-15T00:07:30Z",
+    "pushed_at": "2026-12-15T19:37:43Z"
+  },
+  {
+    "name": "cosmic-unknowns",
+    "description": "Exploratory research on wormholes, quantum spacetime, and cosmic origins: literature, reproducible calculations, and explicit evidence limits.",
+    "category": "Other research & software",
+    "language": "Python",
+    "topics": [],
+    "repository_url": "https://github.com/Biswajit1999/cosmic-unknowns",
+    "live_url": null,
+    "updated_at": "2026-11-11T08:29:47Z",
+    "pushed_at": "2026-12-15T15:24:41Z"
+  },
+  {
+    "name": "Biswajit_Jana.github.io",
+    "description": "Research portfolio of Biswajit Jana covering astrophysics, astronomical instrumentation, exoplanets, precision radial-velocity spectroscopy, scientific computing, open research projects and interactive scientific tools.",
+    "category": "Exoplanets & spectroscopy",
+    "language": "HTML",
+    "topics": [
+      "astronomical-instrumentation",
+      "astronomical-spectroscopy",
+      "astronomy",
+      "astrophysics",
+      "biswajit-jana",
+      "exoplanet-research",
+      "exoplanets",
+      "github-pages",
+      "open-science",
+      "precision-spectroscopy",
+      "radial-velocity",
+      "research-portfolio",
+      "research-software",
+      "scientific-computing",
+      "spectroscopy"
+    ],
+    "repository_url": "https://github.com/Biswajit1999/Biswajit_Jana.github.io",
+    "live_url": "https://biswajit1999.github.io/Biswajit_Jana.github.io/",
+    "updated_at": "2026-10-21T18:21:43Z",
+    "pushed_at": "2026-12-15T09:31:28Z"
+  },
+  {
     "name": "JWST-Cosmic-Anomaly-Lab",
     "description": "Biswajit Jana's JWST research on the October-November 2026 JADES 103607 infrared transient candidate in GOODS-S, with Hubble, Spitzer and Chandra comparisons, plus GLIMPSE-17775 and exoplanet transits.",
     "category": "Exoplanets & spectroscopy",
@@ -29,32 +92,7 @@
     "repository_url": "https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab",
     "live_url": null,
     "updated_at": "2026-12-14T19:18:22Z",
-    "pushed_at": "2026-12-14T19:18:21Z"
-  },
-  {
-    "name": "Biswajit1999",
-    "description": "GitHub profile hub for Biswajit Jana, connecting astrophysics, astronomical instrumentation, exoplanet research, scientific computing, reproducible data analysis and the strongest public research repositories in the portfolio.",
-    "category": "Exoplanets & spectroscopy",
-    "language": "Python",
-    "topics": [
-      "astronomical-instrumentation",
-      "astronomy",
-      "astrophysics",
-      "biswajit-jana",
-      "exoplanet-research",
-      "exoplanets",
-      "github-profile",
-      "open-science",
-      "python",
-      "reproducible-research",
-      "research-portfolio",
-      "research-software",
-      "scientific-computing"
-    ],
-    "repository_url": "https://github.com/Biswajit1999/Biswajit1999",
-    "live_url": null,
-    "updated_at": "2026-10-15T00:07:30Z",
-    "pushed_at": "2026-12-14T14:25:26Z"
+    "pushed_at": "2026-12-15T09:16:59Z"
   },
   {
     "name": "Biswajit1999.github.io",
@@ -73,7 +111,7 @@
     "repository_url": "https://github.com/Biswajit1999/Biswajit1999.github.io",
     "live_url": "https://biswajit1999.github.io/",
     "updated_at": "2026-11-12T13:40:28Z",
-    "pushed_at": "2026-12-13T19:01:55Z"
+    "pushed_at": "2026-12-14T20:47:58Z"
   },
   {
     "name": "PhotonSense-Lab",
@@ -83,7 +121,7 @@
     "topics": [],
     "repository_url": "https://github.com/Biswajit1999/PhotonSense-Lab",
     "live_url": "https://biswajit1999.github.io/PhotonSense-Lab/",
-    "updated_at": "2026-12-11T15:05:26Z",
+    "updated_at": "2026-12-14T23:16:23Z",
     "pushed_at": "2026-12-12T15:33:00Z"
   },
   {
@@ -608,17 +646,6 @@
     "live_url": "https://biswajit1999.github.io/spectrograph-rv-precision-lab/",
     "updated_at": "2026-10-15T00:07:34Z",
     "pushed_at": "2026-12-01T23:51:30Z"
-  },
-  {
-    "name": "cosmic-unknowns",
-    "description": "Exploratory research on wormholes, quantum spacetime, and cosmic origins: literature, reproducible calculations, and explicit evidence limits.",
-    "category": "Other research & software",
-    "language": "Python",
-    "topics": [],
-    "repository_url": "https://github.com/Biswajit1999/cosmic-unknowns",
-    "live_url": null,
-    "updated_at": "2026-11-11T08:29:47Z",
-    "pushed_at": "2026-11-25T10:44:37Z"
   },
   {
     "name": "gamma-ray-burst-timing",
@@ -2884,33 +2911,6 @@
     "live_url": "https://biswajit1999.github.io/reaction-diffusion-morphogenesis-lab/",
     "updated_at": "2026-10-15T00:07:43Z",
     "pushed_at": "2026-11-01T09:39:14Z"
-  },
-  {
-    "name": "Biswajit_Jana.github.io",
-    "description": "Research portfolio of Biswajit Jana covering astrophysics, astronomical instrumentation, exoplanets, precision radial-velocity spectroscopy, scientific computing, open research projects and interactive scientific tools.",
-    "category": "Exoplanets & spectroscopy",
-    "language": "HTML",
-    "topics": [
-      "astronomical-instrumentation",
-      "astronomical-spectroscopy",
-      "astronomy",
-      "astrophysics",
-      "biswajit-jana",
-      "exoplanet-research",
-      "exoplanets",
-      "github-pages",
-      "open-science",
-      "precision-spectroscopy",
-      "radial-velocity",
-      "research-portfolio",
-      "research-software",
-      "scientific-computing",
-      "spectroscopy"
-    ],
-    "repository_url": "https://github.com/Biswajit1999/Biswajit_Jana.github.io",
-    "live_url": "https://biswajit1999.github.io/Biswajit_Jana.github.io/",
-    "updated_at": "2026-10-21T18:21:43Z",
-    "pushed_at": "2026-10-21T18:21:38Z"
   },
   {
     "name": "Master-Thesis-2024",
