@@ -22,7 +22,26 @@
     "repository_url": "https://github.com/Biswajit1999/Biswajit1999",
     "live_url": null,
     "updated_at": "2026-10-15T00:07:30Z",
-    "pushed_at": "2026-12-18T05:33:50Z"
+    "pushed_at": "2026-12-19T05:24:36Z"
+  },
+  {
+    "name": "Biswajit1999.github.io",
+    "description": "Automatically refreshed discovery index for Biswajit Jana astronomy research software, live scientific projects, source repositories and project sitemaps.",
+    "category": "Other research & software",
+    "language": "HTML",
+    "topics": [
+      "astronomy",
+      "astrophysics",
+      "github-pages",
+      "open-science",
+      "portfolio",
+      "research-software",
+      "scientific-computing"
+    ],
+    "repository_url": "https://github.com/Biswajit1999/Biswajit1999.github.io",
+    "live_url": "https://biswajit1999.github.io/",
+    "updated_at": "2026-11-12T13:40:28Z",
+    "pushed_at": "2026-12-18T10:30:38Z"
   },
   {
     "name": "cosmic-unknowns",
@@ -63,7 +82,7 @@
       "time-domain-astronomy"
     ],
     "repository_url": "https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab",
-    "live_url": null,
+    "live_url": "https://biswajit1999.github.io/JWST-Cosmic-Anomaly-Lab/",
     "updated_at": "2026-12-14T19:18:22Z",
     "pushed_at": "2026-12-17T20:58:07Z"
   },
@@ -592,25 +611,6 @@
     "live_url": "https://biswajit1999.github.io/gaia-star-pairs/",
     "updated_at": "2026-10-15T00:07:54Z",
     "pushed_at": "2026-12-17T17:45:12Z"
-  },
-  {
-    "name": "Biswajit1999.github.io",
-    "description": "Automatically refreshed discovery index for Biswajit Jana astronomy research software, live scientific projects, source repositories and project sitemaps.",
-    "category": "Other research & software",
-    "language": "HTML",
-    "topics": [
-      "astronomy",
-      "astrophysics",
-      "github-pages",
-      "open-science",
-      "portfolio",
-      "research-software",
-      "scientific-computing"
-    ],
-    "repository_url": "https://github.com/Biswajit1999/Biswajit1999.github.io",
-    "live_url": "https://biswajit1999.github.io/",
-    "updated_at": "2026-11-12T13:40:28Z",
-    "pushed_at": "2026-12-17T10:56:51Z"
   },
   {
     "name": "Biswajit_Jana.github.io",
