@@ -22,7 +22,34 @@
     "repository_url": "https://github.com/Biswajit1999/Biswajit1999",
     "live_url": null,
     "updated_at": "2026-10-15T00:07:30Z",
-    "pushed_at": "2026-12-19T05:24:36Z"
+    "pushed_at": "2026-12-20T05:15:05Z"
+  },
+  {
+    "name": "gaia-star-pairs",
+    "description": "Gaia stellar-pair analysis for common proper motion, parallax consistency and binary-candidate diagnostics, using reproducible catalogue analysis to distinguish physically associated systems from chance alignments.",
+    "category": "Scientific computing",
+    "language": "Python",
+    "topics": [
+      "astrometry",
+      "astronomy",
+      "astrophysics",
+      "binary-stars",
+      "catalog-analysis",
+      "common-proper-motion",
+      "data-analysis",
+      "gaia",
+      "gaia-dr3",
+      "parallax",
+      "proper-motion",
+      "reproducible-research",
+      "research-software",
+      "scientific-computing",
+      "stellar-astrophysics"
+    ],
+    "repository_url": "https://github.com/Biswajit1999/gaia-star-pairs",
+    "live_url": "https://biswajit1999.github.io/gaia-star-pairs/",
+    "updated_at": "2026-10-15T00:07:54Z",
+    "pushed_at": "2026-12-20T00:49:22Z"
   },
   {
     "name": "Biswajit1999.github.io",
@@ -41,7 +68,7 @@
     "repository_url": "https://github.com/Biswajit1999/Biswajit1999.github.io",
     "live_url": "https://biswajit1999.github.io/",
     "updated_at": "2026-11-12T13:40:28Z",
-    "pushed_at": "2026-12-18T10:30:38Z"
+    "pushed_at": "2026-12-19T10:00:03Z"
   },
   {
     "name": "cosmic-unknowns",
@@ -584,33 +611,6 @@
     "live_url": "https://biswajit1999.github.io/PhotonSense-Lab/",
     "updated_at": "2026-12-14T23:16:23Z",
     "pushed_at": "2026-12-17T17:45:15Z"
-  },
-  {
-    "name": "gaia-star-pairs",
-    "description": "Gaia stellar-pair analysis for common proper motion, parallax consistency and binary-candidate diagnostics, using reproducible catalogue analysis to distinguish physically associated systems from chance alignments.",
-    "category": "Scientific computing",
-    "language": "Python",
-    "topics": [
-      "astrometry",
-      "astronomy",
-      "astrophysics",
-      "binary-stars",
-      "catalog-analysis",
-      "common-proper-motion",
-      "data-analysis",
-      "gaia",
-      "gaia-dr3",
-      "parallax",
-      "proper-motion",
-      "reproducible-research",
-      "research-software",
-      "scientific-computing",
-      "stellar-astrophysics"
-    ],
-    "repository_url": "https://github.com/Biswajit1999/gaia-star-pairs",
-    "live_url": "https://biswajit1999.github.io/gaia-star-pairs/",
-    "updated_at": "2026-10-15T00:07:54Z",
-    "pushed_at": "2026-12-17T17:45:12Z"
   },
   {
     "name": "Biswajit_Jana.github.io",
