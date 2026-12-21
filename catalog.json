@@ -22,64 +22,7 @@
     "repository_url": "https://github.com/Biswajit1999/Biswajit1999",
     "live_url": null,
     "updated_at": "2026-10-15T00:07:30Z",
-    "pushed_at": "2026-12-20T05:15:05Z"
-  },
-  {
-    "name": "gaia-star-pairs",
-    "description": "Gaia stellar-pair analysis for common proper motion, parallax consistency and binary-candidate diagnostics, using reproducible catalogue analysis to distinguish physically associated systems from chance alignments.",
-    "category": "Scientific computing",
-    "language": "Python",
-    "topics": [
-      "astrometry",
-      "astronomy",
-      "astrophysics",
-      "binary-stars",
-      "catalog-analysis",
-      "common-proper-motion",
-      "data-analysis",
-      "gaia",
-      "gaia-dr3",
-      "parallax",
-      "proper-motion",
-      "reproducible-research",
-      "research-software",
-      "scientific-computing",
-      "stellar-astrophysics"
-    ],
-    "repository_url": "https://github.com/Biswajit1999/gaia-star-pairs",
-    "live_url": "https://biswajit1999.github.io/gaia-star-pairs/",
-    "updated_at": "2026-10-15T00:07:54Z",
-    "pushed_at": "2026-12-20T00:49:22Z"
-  },
-  {
-    "name": "Biswajit1999.github.io",
-    "description": "Automatically refreshed discovery index for Biswajit Jana astronomy research software, live scientific projects, source repositories and project sitemaps.",
-    "category": "Other research & software",
-    "language": "HTML",
-    "topics": [
-      "astronomy",
-      "astrophysics",
-      "github-pages",
-      "open-science",
-      "portfolio",
-      "research-software",
-      "scientific-computing"
-    ],
-    "repository_url": "https://github.com/Biswajit1999/Biswajit1999.github.io",
-    "live_url": "https://biswajit1999.github.io/",
-    "updated_at": "2026-11-12T13:40:28Z",
-    "pushed_at": "2026-12-19T10:00:03Z"
-  },
-  {
-    "name": "cosmic-unknowns",
-    "description": "Exploratory research on wormholes, quantum spacetime, and cosmic origins: literature, reproducible calculations, and explicit evidence limits.",
-    "category": "Other research & software",
-    "language": "Python",
-    "topics": [],
-    "repository_url": "https://github.com/Biswajit1999/cosmic-unknowns",
-    "live_url": null,
-    "updated_at": "2026-11-11T08:29:47Z",
-    "pushed_at": "2026-12-17T21:04:09Z"
+    "pushed_at": "2026-12-21T05:51:16Z"
   },
   {
     "name": "JWST-Cosmic-Anomaly-Lab",
@@ -110,8 +53,91 @@
     ],
     "repository_url": "https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab",
     "live_url": "https://biswajit1999.github.io/JWST-Cosmic-Anomaly-Lab/",
-    "updated_at": "2026-12-14T19:18:22Z",
-    "pushed_at": "2026-12-17T20:58:07Z"
+    "updated_at": "2026-12-20T14:50:43Z",
+    "pushed_at": "2026-12-20T14:54:57Z"
+  },
+  {
+    "name": "cmb-anomaly-lab",
+    "description": "Cosmic microwave background research by Biswajit Jana: Planck CMB anomalies, HEALPix sky simulations, CAMB primordial models, SciencePlots, equations and a reproducible research report.",
+    "category": "Cosmology & galaxies",
+    "language": "HTML",
+    "topics": [
+      "astrophysics",
+      "camb",
+      "cmb",
+      "cmb-anomalies",
+      "cosmic-microwave-background",
+      "cosmology",
+      "healpix",
+      "mathematical-physics",
+      "monte-carlo",
+      "planck",
+      "primordial-power-spectrum",
+      "python",
+      "reproducible-research",
+      "scienceplots"
+    ],
+    "repository_url": "https://github.com/Biswajit1999/cmb-anomaly-lab",
+    "live_url": "https://biswajit1999.github.io/cmb-anomaly-lab/",
+    "updated_at": "2026-11-09T09:18:10Z",
+    "pushed_at": "2026-12-20T14:47:22Z"
+  },
+  {
+    "name": "Biswajit1999.github.io",
+    "description": "Automatically refreshed discovery index for Biswajit Jana astronomy research software, live scientific projects, source repositories and project sitemaps.",
+    "category": "Other research & software",
+    "language": "HTML",
+    "topics": [
+      "astronomy",
+      "astrophysics",
+      "github-pages",
+      "open-science",
+      "portfolio",
+      "research-software",
+      "scientific-computing"
+    ],
+    "repository_url": "https://github.com/Biswajit1999/Biswajit1999.github.io",
+    "live_url": "https://biswajit1999.github.io/",
+    "updated_at": "2026-11-12T13:40:28Z",
+    "pushed_at": "2026-12-20T10:05:48Z"
+  },
+  {
+    "name": "gaia-star-pairs",
+    "description": "Gaia stellar-pair analysis for common proper motion, parallax consistency and binary-candidate diagnostics, using reproducible catalogue analysis to distinguish physically associated systems from chance alignments.",
+    "category": "Scientific computing",
+    "language": "Python",
+    "topics": [
+      "astrometry",
+      "astronomy",
+      "astrophysics",
+      "binary-stars",
+      "catalog-analysis",
+      "common-proper-motion",
+      "data-analysis",
+      "gaia",
+      "gaia-dr3",
+      "parallax",
+      "proper-motion",
+      "reproducible-research",
+      "research-software",
+      "scientific-computing",
+      "stellar-astrophysics"
+    ],
+    "repository_url": "https://github.com/Biswajit1999/gaia-star-pairs",
+    "live_url": "https://biswajit1999.github.io/gaia-star-pairs/",
+    "updated_at": "2026-10-15T00:07:54Z",
+    "pushed_at": "2026-12-20T00:49:22Z"
+  },
+  {
+    "name": "cosmic-unknowns",
+    "description": "Exploratory research on wormholes, quantum spacetime, and cosmic origins: literature, reproducible calculations, and explicit evidence limits.",
+    "category": "Other research & software",
+    "language": "Python",
+    "topics": [],
+    "repository_url": "https://github.com/Biswajit1999/cosmic-unknowns",
+    "live_url": null,
+    "updated_at": "2026-11-11T08:29:47Z",
+    "pushed_at": "2026-12-17T21:04:09Z"
   },
   {
     "name": "cosmic-ray-cleanup",
@@ -2085,32 +2111,6 @@
     "live_url": "https://biswajit1999.github.io/betelgeuse-observatory/",
     "updated_at": "2026-10-15T00:07:19Z",
     "pushed_at": "2026-11-19T16:32:24Z"
-  },
-  {
-    "name": "cmb-anomaly-lab",
-    "description": "Cosmic microwave background research by Biswajit Jana: Planck CMB anomalies, HEALPix sky simulations, CAMB primordial models, SciencePlots, equations and a reproducible research report.",
-    "category": "Cosmology & galaxies",
-    "language": "HTML",
-    "topics": [
-      "astrophysics",
-      "camb",
-      "cmb",
-      "cmb-anomalies",
-      "cosmic-microwave-background",
-      "cosmology",
-      "healpix",
-      "mathematical-physics",
-      "monte-carlo",
-      "planck",
-      "primordial-power-spectrum",
-      "python",
-      "reproducible-research",
-      "scienceplots"
-    ],
-    "repository_url": "https://github.com/Biswajit1999/cmb-anomaly-lab",
-    "live_url": "https://biswajit1999.github.io/cmb-anomaly-lab/",
-    "updated_at": "2026-11-09T09:18:10Z",
-    "pushed_at": "2026-11-19T16:32:23Z"
   },
   {
     "name": "Cosmic-Lens-Lab",
