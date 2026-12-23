@@ -1,5 +1,49 @@
 [
   {
+    "name": "Biswajit1999",
+    "description": "GitHub profile hub for Biswajit Jana, connecting astrophysics, astronomical instrumentation, exoplanet research, scientific computing, reproducible data analysis and the strongest public research repositories in the portfolio.",
+    "category": "Exoplanets & spectroscopy",
+    "language": "Python",
+    "topics": [
+      "astronomical-instrumentation",
+      "astronomy",
+      "astrophysics",
+      "biswajit-jana",
+      "exoplanet-research",
+      "exoplanets",
+      "github-profile",
+      "open-science",
+      "python",
+      "reproducible-research",
+      "research-portfolio",
+      "research-software",
+      "scientific-computing"
+    ],
+    "repository_url": "https://github.com/Biswajit1999/Biswajit1999",
+    "live_url": null,
+    "updated_at": "2026-10-15T00:07:30Z",
+    "pushed_at": "2026-12-23T06:12:39Z"
+  },
+  {
+    "name": "Biswajit1999.github.io",
+    "description": "Automatically refreshed discovery index for Biswajit Jana astronomy research software, live scientific projects, source repositories and project sitemaps.",
+    "category": "Other research & software",
+    "language": "HTML",
+    "topics": [
+      "astronomy",
+      "astrophysics",
+      "github-pages",
+      "open-science",
+      "portfolio",
+      "research-software",
+      "scientific-computing"
+    ],
+    "repository_url": "https://github.com/Biswajit1999/Biswajit1999.github.io",
+    "live_url": "https://biswajit1999.github.io/",
+    "updated_at": "2026-11-12T13:40:28Z",
+    "pushed_at": "2026-12-22T11:31:29Z"
+  },
+  {
     "name": "hd106315b-exoplanet-report",
     "description": "Warm super-Earth transit study using multiple TESS sectors to test consistency, timing and correlated noise, explicitly preserving mixed evidence rather than over-combining weak detections.",
     "category": "Exoplanets & spectroscopy",
@@ -375,31 +419,6 @@
     "live_url": null,
     "updated_at": "2026-10-15T00:07:20Z",
     "pushed_at": "2026-12-22T06:50:12Z"
-  },
-  {
-    "name": "Biswajit1999",
-    "description": "GitHub profile hub for Biswajit Jana, connecting astrophysics, astronomical instrumentation, exoplanet research, scientific computing, reproducible data analysis and the strongest public research repositories in the portfolio.",
-    "category": "Exoplanets & spectroscopy",
-    "language": "Python",
-    "topics": [
-      "astronomical-instrumentation",
-      "astronomy",
-      "astrophysics",
-      "biswajit-jana",
-      "exoplanet-research",
-      "exoplanets",
-      "github-profile",
-      "open-science",
-      "python",
-      "reproducible-research",
-      "research-portfolio",
-      "research-software",
-      "scientific-computing"
-    ],
-    "repository_url": "https://github.com/Biswajit1999/Biswajit1999",
-    "live_url": null,
-    "updated_at": "2026-10-15T00:07:30Z",
-    "pushed_at": "2026-12-22T06:49:29Z"
   },
   {
     "name": "wasp-69b-exoplanet-report",
@@ -1077,25 +1096,6 @@
     "live_url": "https://biswajit1999.github.io/gravitational-microlensing-detection-method/",
     "updated_at": "2026-10-15T00:08:36Z",
     "pushed_at": "2026-12-21T17:10:46Z"
-  },
-  {
-    "name": "Biswajit1999.github.io",
-    "description": "Automatically refreshed discovery index for Biswajit Jana astronomy research software, live scientific projects, source repositories and project sitemaps.",
-    "category": "Other research & software",
-    "language": "HTML",
-    "topics": [
-      "astronomy",
-      "astrophysics",
-      "github-pages",
-      "open-science",
-      "portfolio",
-      "research-software",
-      "scientific-computing"
-    ],
-    "repository_url": "https://github.com/Biswajit1999/Biswajit1999.github.io",
-    "live_url": "https://biswajit1999.github.io/",
-    "updated_at": "2026-11-12T13:40:28Z",
-    "pushed_at": "2026-12-21T11:46:10Z"
   },
   {
     "name": "JWST-Cosmic-Anomaly-Lab",
