@@ -22,7 +22,26 @@
     "repository_url": "https://github.com/Biswajit1999/Biswajit1999",
     "live_url": null,
     "updated_at": "2026-10-15T00:07:30Z",
-    "pushed_at": "2026-12-24T06:19:02Z"
+    "pushed_at": "2026-12-25T06:21:51Z"
+  },
+  {
+    "name": "Biswajit1999.github.io",
+    "description": "Automatically refreshed discovery index for Biswajit Jana astronomy research software, live scientific projects, source repositories and project sitemaps.",
+    "category": "Other research & software",
+    "language": "HTML",
+    "topics": [
+      "astronomy",
+      "astrophysics",
+      "github-pages",
+      "open-science",
+      "portfolio",
+      "research-software",
+      "scientific-computing"
+    ],
+    "repository_url": "https://github.com/Biswajit1999/Biswajit1999.github.io",
+    "live_url": "https://biswajit1999.github.io/",
+    "updated_at": "2026-11-12T13:40:28Z",
+    "pushed_at": "2026-12-24T11:27:09Z"
   },
   {
     "name": "exohspec-thar-atlas",
@@ -493,25 +512,6 @@
     "live_url": null,
     "updated_at": "2026-10-15T00:07:51Z",
     "pushed_at": "2026-12-23T17:08:16Z"
-  },
-  {
-    "name": "Biswajit1999.github.io",
-    "description": "Automatically refreshed discovery index for Biswajit Jana astronomy research software, live scientific projects, source repositories and project sitemaps.",
-    "category": "Other research & software",
-    "language": "HTML",
-    "topics": [
-      "astronomy",
-      "astrophysics",
-      "github-pages",
-      "open-science",
-      "portfolio",
-      "research-software",
-      "scientific-computing"
-    ],
-    "repository_url": "https://github.com/Biswajit1999/Biswajit1999.github.io",
-    "live_url": "https://biswajit1999.github.io/",
-    "updated_at": "2026-11-12T13:40:28Z",
-    "pushed_at": "2026-12-23T11:26:45Z"
   },
   {
     "name": "hd106315b-exoplanet-report",
