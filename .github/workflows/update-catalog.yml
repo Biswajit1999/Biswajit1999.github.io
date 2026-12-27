@@ -25,6 +25,6 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html catalog.json sitemap.xml robots.txt
+          git add index.html catalog.json sitemap.xml sitemap-index.xml robots.txt
           git commit -m "chore: refresh public research catalog"
           git push
