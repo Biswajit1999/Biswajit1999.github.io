@@ -22,7 +22,26 @@
     "repository_url": "https://github.com/Biswajit1999/Biswajit1999",
     "live_url": null,
     "updated_at": "2026-10-15T00:07:30Z",
-    "pushed_at": "2026-12-28T06:52:58Z"
+    "pushed_at": "2026-12-29T07:20:14Z"
+  },
+  {
+    "name": "Biswajit1999.github.io",
+    "description": "Automatically refreshed discovery index for Biswajit Jana astronomy research software, live scientific projects, source repositories and project sitemaps.",
+    "category": "Other research & software",
+    "language": "HTML",
+    "topics": [
+      "astronomy",
+      "astrophysics",
+      "github-pages",
+      "open-science",
+      "portfolio",
+      "research-software",
+      "scientific-computing"
+    ],
+    "repository_url": "https://github.com/Biswajit1999/Biswajit1999.github.io",
+    "live_url": "https://biswajit1999.github.io/",
+    "updated_at": "2026-11-12T13:40:28Z",
+    "pushed_at": "2026-12-28T13:01:27Z"
   },
   {
     "name": "wasp-12b-exoplanet-report",
@@ -178,25 +197,6 @@
     "live_url": "https://biswajit1999.github.io/k2-18b-exoplanet-report/",
     "updated_at": "2026-10-14T18:01:01Z",
     "pushed_at": "2026-12-27T17:06:20Z"
-  },
-  {
-    "name": "Biswajit1999.github.io",
-    "description": "Automatically refreshed discovery index for Biswajit Jana astronomy research software, live scientific projects, source repositories and project sitemaps.",
-    "category": "Other research & software",
-    "language": "HTML",
-    "topics": [
-      "astronomy",
-      "astrophysics",
-      "github-pages",
-      "open-science",
-      "portfolio",
-      "research-software",
-      "scientific-computing"
-    ],
-    "repository_url": "https://github.com/Biswajit1999/Biswajit1999.github.io",
-    "live_url": "https://biswajit1999.github.io/",
-    "updated_at": "2026-11-12T13:40:28Z",
-    "pushed_at": "2026-12-27T11:08:07Z"
   },
   {
     "name": "AstroBis",
