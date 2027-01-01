@@ -1,32 +1,5 @@
 [
   {
-    "name": "Biswajit_Jana.github.io",
-    "description": "Research portfolio of Biswajit Jana covering astrophysics, astronomical instrumentation, exoplanets, precision radial-velocity spectroscopy, scientific computing, open research projects and interactive scientific tools.",
-    "category": "Exoplanets & spectroscopy",
-    "language": "HTML",
-    "topics": [
-      "astronomical-instrumentation",
-      "astronomical-spectroscopy",
-      "astronomy",
-      "astrophysics",
-      "biswajit-jana",
-      "exoplanet-research",
-      "exoplanets",
-      "github-pages",
-      "open-science",
-      "precision-spectroscopy",
-      "radial-velocity",
-      "research-portfolio",
-      "research-software",
-      "scientific-computing",
-      "spectroscopy"
-    ],
-    "repository_url": "https://github.com/Biswajit1999/Biswajit_Jana.github.io",
-    "live_url": "https://biswajit1999.github.io/Biswajit_Jana.github.io/",
-    "updated_at": "2026-10-21T18:21:43Z",
-    "pushed_at": "2026-12-31T07:45:08Z"
-  },
-  {
     "name": "Biswajit1999",
     "description": "GitHub profile hub for Biswajit Jana, connecting astrophysics, astronomical instrumentation, exoplanet research, scientific computing, reproducible data analysis and the strongest public research repositories in the portfolio.",
     "category": "Exoplanets & spectroscopy",
@@ -49,7 +22,7 @@
     "repository_url": "https://github.com/Biswajit1999/Biswajit1999",
     "live_url": null,
     "updated_at": "2026-10-15T00:07:30Z",
-    "pushed_at": "2026-12-31T06:43:09Z"
+    "pushed_at": "2027-01-01T07:10:00Z"
   },
   {
     "name": "exohspec-thar-atlas",
@@ -81,7 +54,7 @@
     "repository_url": "https://github.com/Biswajit1999/exohspec-thar-atlas",
     "live_url": "https://biswajit1999.github.io/exohspec-thar-atlas/",
     "updated_at": "2026-10-15T00:07:56Z",
-    "pushed_at": "2026-12-30T18:33:02Z"
+    "pushed_at": "2026-12-31T18:03:49Z"
   },
   {
     "name": "Biswajit1999.github.io",
@@ -100,7 +73,34 @@
     "repository_url": "https://github.com/Biswajit1999/Biswajit1999.github.io",
     "live_url": "https://biswajit1999.github.io/",
     "updated_at": "2026-11-12T13:40:28Z",
-    "pushed_at": "2026-12-30T11:50:38Z"
+    "pushed_at": "2026-12-31T12:16:41Z"
+  },
+  {
+    "name": "Biswajit_Jana.github.io",
+    "description": "Research portfolio of Biswajit Jana covering astrophysics, astronomical instrumentation, exoplanets, precision radial-velocity spectroscopy, scientific computing, open research projects and interactive scientific tools.",
+    "category": "Exoplanets & spectroscopy",
+    "language": "HTML",
+    "topics": [
+      "astronomical-instrumentation",
+      "astronomical-spectroscopy",
+      "astronomy",
+      "astrophysics",
+      "biswajit-jana",
+      "exoplanet-research",
+      "exoplanets",
+      "github-pages",
+      "open-science",
+      "precision-spectroscopy",
+      "radial-velocity",
+      "research-portfolio",
+      "research-software",
+      "scientific-computing",
+      "spectroscopy"
+    ],
+    "repository_url": "https://github.com/Biswajit1999/Biswajit_Jana.github.io",
+    "live_url": "https://biswajit1999.github.io/Biswajit_Jana.github.io/",
+    "updated_at": "2026-10-21T18:21:43Z",
+    "pushed_at": "2026-12-31T07:45:08Z"
   },
   {
     "name": "cmb-anomaly-lab",
